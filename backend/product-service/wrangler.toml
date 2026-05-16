@@ -1,0 +1,10 @@
+name = "product-service"
+compatibility_date = "2024-02-08"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "product-db"
+database_id = "local-product-db"
+
+[vars]
+JWT_SECRET = "secret"

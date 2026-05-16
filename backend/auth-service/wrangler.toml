@@ -1,0 +1,10 @@
+name = "auth-service"
+compatibility_date = "2024-02-08"
+
+[vars]
+# API_SECRET = "secret"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "auth-db"
+database_id = "local-auth-db"

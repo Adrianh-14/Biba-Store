@@ -1,0 +1,11 @@
+{
+    "name": "biba-store-backend",
+    "version": "1.0.0",
+    "description": "Backend services for Biba Store",
+    "scripts": {
+        "dev": "concurrently \"npm run dev --prefix auth-service\" \"npm run dev --prefix order-service\" \"npm run dev --prefix product-service\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "name": "Bolso Clásico",
+    "description": "Un bolso elegante.",
+    "price": 49.99,
+    "stock": 10,
+    "image_url": "https://via.placeholder.com/150"
+}
